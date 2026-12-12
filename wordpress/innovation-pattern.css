@@ -1,0 +1,33 @@
+/* NOVA Gutenberg pattern styles. Add to your theme stylesheet or enqueue this file. */
+.nova-page{--nova-ink:#10152d;--nova-paper:#f5f5f0;--nova-violet:#8874ff;--nova-lime:#d8ff67;color:var(--nova-ink);font-family:"DM Sans",sans-serif}
+.nova-page .nova-announcement{background:var(--nova-lime);padding:8px 18px;font-size:10px;font-weight:800;letter-spacing:.12em}
+.nova-page .nova-nav{padding-top:22px;padding-bottom:22px}
+.nova-page .nova-logo{font-weight:800;letter-spacing:.12em}
+.nova-page .nova-hero,.nova-page .nova-explore,.nova-page .nova-cta{background:var(--nova-ink);color:#fff;padding:clamp(65px,9vw,125px) max(6%,calc((100% - 1120px)/2))}
+.nova-page .nova-hero{background-image:radial-gradient(circle at 78% 38%,rgba(136,116,255,.32),transparent 34%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:auto,70px 70px,70px 70px}
+.nova-page .nova-display{font-size:clamp(58px,8vw,108px);line-height:.98;letter-spacing:-.075em;max-width:850px}
+.nova-page .nova-eyebrow{font-size:10px;font-weight:800;letter-spacing:.18em;color:var(--nova-violet)}
+.nova-page .nova-hero .nova-eyebrow,.nova-page .nova-explore .nova-eyebrow,.nova-page .nova-cta .nova-eyebrow{color:#b5a8ff}
+.nova-page .nova-lead{font-size:clamp(17px,2vw,22px);max-width:620px;line-height:1.7}
+.nova-page .nova-button .wp-element-button{background:var(--nova-lime);color:var(--nova-ink);border-radius:2px;padding:15px 22px;font-weight:800}
+.nova-page .nova-intro{padding-top:90px;padding-bottom:90px}
+.nova-page .nova-intro h2,.nova-page .nova-community h2,.nova-page .nova-cta h2{font-size:clamp(38px,5.5vw,68px);line-height:1.06;letter-spacing:-.06em}
+.nova-page .nova-intro h2 em,.nova-page .nova-community h2 em,.nova-page .nova-cta h2 em{color:var(--nova-violet);font-style:normal}
+.nova-page .nova-principles{border-top:1px solid rgba(16,21,45,.15);padding-top:25px;margin-top:42px;gap:25px}
+.nova-page .nova-principles h3{font-size:17px}
+.nova-page .nova-explore h2{font-size:clamp(40px,5.5vw,70px);letter-spacing:-.06em}
+.nova-page .nova-explore h2 em{color:var(--nova-lime);font-style:normal}
+.nova-page .nova-card-grid{gap:16px;margin-top:42px}
+.nova-page .nova-card-cover{border-radius:0;min-height:280px!important;box-shadow:inset 0 -90px 100px rgba(10,13,35,.55)}
+.nova-page .nova-card-cover h3{font-size:25px}
+.nova-page .nova-community{padding-top:95px;padding-bottom:95px}
+.nova-page .nova-community-image img{width:100%;height:390px;object-fit:cover}
+.nova-page .nova-stats{border-top:1px solid rgba(16,21,45,.15);border-bottom:1px solid rgba(16,21,45,.15);padding:25px 0;margin-top:50px}
+.nova-page .nova-stats h3{font-size:40px;margin:0}
+.nova-page .nova-stats p{font-size:12px;color:#73798a}
+.nova-page .nova-cta{padding-top:100px;padding-bottom:110px;background-image:radial-gradient(circle at 80% 45%,rgba(80,65,169,.55),transparent 36%)}
+.nova-page .nova-cta h2{max-width:900px}
+.nova-page .nova-cta h2 em{color:var(--nova-lime);font-style:normal}
+.nova-page .nova-cta>p:not(.nova-eyebrow){color:#b7bdd0;max-width:500px}
+.nova-page .nova-button-dark .wp-element-button{background:var(--nova-ink);color:#fff;border-radius:2px}
+@media(max-width:781px){.nova-page .nova-principles,.nova-page .nova-card-grid,.nova-page .nova-stats{gap:18px}.nova-page .nova-community-image img{height:270px}.nova-page .nova-display{font-size:clamp(52px,13vw,76px)}}
