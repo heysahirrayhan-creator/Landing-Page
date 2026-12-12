@@ -1,6 +1,6 @@
 <?php
 /**
- * NOVA — Innovation Landing Page block pattern.
+ * ORBITA — Innovation Landing Page block pattern.
  *
  * Install this file in a small custom plugin or include it from your theme's
  * functions.php. The preview page is innovation.html; this pattern recreates
@@ -13,13 +13,13 @@ add_action( 'init', function () {
 
     register_block_pattern_category(
         'nova-innovation',
-        array( 'label' => __( 'NOVA — Innovation', 'nova-innovation' ) )
+        array( 'label' => __( 'ORBITA — Innovation', 'nova-innovation' ) )
     );
 
     register_block_pattern(
         'nova-innovation/landing-page',
         array(
-            'title'       => __( 'NOVA — Innovation Landing Page', 'nova-innovation' ),
+            'title'       => __( 'ORBITA — Innovation Landing Page', 'nova-innovation' ),
             'description' => __( 'A premium, dark editorial landing page for ideas, innovation and community.', 'nova-innovation' ),
             'categories'  => array( 'nova-innovation', 'featured' ),
             'viewportWidth' => 1440,
@@ -45,7 +45,7 @@ add_action( 'init', function () {
 <div class="wp-block-group alignwide nova-community" id="nova-community"><!-- wp:paragraph {"className":"nova-eyebrow"} --><p class="nova-eyebrow">03 / THE PEOPLE</p><!-- /wp:paragraph --><!-- wp:columns {"verticalAlignment":"center"} --><div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"50%"} --><div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Different minds. <em>Shared momentum.</em></h2><!-- /wp:heading --><!-- wp:paragraph --><p>A great idea can come from anywhere. We make room for students, makers, founders, researchers and anyone ready to turn curiosity into action.</p><!-- /wp:paragraph --><!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"nova-button-dark"} --><div class="wp-block-button nova-button-dark"><a class="wp-block-button__link wp-element-button" href="#nova-join">Find your place ↗</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div><!-- /wp:column --><!-- wp:column {"width":"50%"} --><div class="wp-block-column" style="flex-basis:50%"><!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"nova-community-image"} --><figure class="wp-block-image size-large nova-community-image"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A diverse group of people collaborating around a table"/></figure><!-- /wp:image --></div><!-- /wp:column --></div><!-- /wp:columns --><!-- wp:columns {"className":"nova-stats"} --><div class="wp-block-columns nova-stats"><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">120+</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Curious minds</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">35+</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Ideas explored</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">18</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Creative sessions</p><!-- /wp:paragraph --></div><!-- /wp:column --></div><!-- /wp:columns --></div>
 <!-- /wp:group -->
 <!-- wp:group {"align":"full","className":"nova-cta","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull nova-cta" id="nova-join"><!-- wp:paragraph {"className":"nova-eyebrow"} --><p class="nova-eyebrow">04 / YOUR NEXT STEP</p><!-- /wp:paragraph --><!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Have a question? <em>Start a conversation.</em></h2><!-- /wp:heading --><!-- wp:paragraph --><p>Bring your curiosity, your half-formed idea or your big ambition. There’s room to start.</p><!-- /wp:paragraph --><!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"nova-button"} --><div class="wp-block-button nova-button"><a class="wp-block-button__link wp-element-button" href="mailto:hello@nova.example?subject=Let%27s%20talk%20innovation">Let’s talk ↗</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div>
+<div class="wp-block-group alignfull nova-cta" id="nova-join"><!-- wp:paragraph {"className":"nova-eyebrow"} --><p class="nova-eyebrow">04 / YOUR NEXT STEP</p><!-- /wp:paragraph --><!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Have a question? <em>Start a conversation.</em></h2><!-- /wp:heading --><!-- wp:paragraph --><p>Bring your curiosity, your half-formed idea or your big ambition. There’s room to start.</p><!-- /wp:paragraph --><!-- wp:buttons --><div class="wp-block-buttons"><!-- wp:button {"className":"nova-button"} --><div class="wp-block-button nova-button"><a class="wp-block-button__link wp-element-button" href="mailto:hello@hello.orbita.example?subject=Let%27s%20talk%20innovation">Let’s talk ↗</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div>
 <!-- /wp:group -->
 </div>
 <!-- /wp:group -->',
