@@ -40,3 +40,56 @@
     counters.forEach(counter => observer.observe(counter));
   } else counters.forEach(animateCounter);
 })();
+
+/* ORBITA AI chat interface */
+(() => {
+  const root = document.querySelector('#orbita-chat');
+  if (!root) return;
+  const launcher = root.querySelector('.orbita-chat-launcher');
+  const panel = root.querySelector('.orbita-chat-panel');
+  const close = root.querySelector('.orbita-chat-close');
+  const form = root.querySelector('.orbita-chat-form');
+  const input = form.querySelector('input');
+  const messages = root.querySelector('.orbita-chat-messages');
+  const setOpen = open => {
+    panel.hidden = !open;
+    launcher.setAttribute('aria-expanded', String(open));
+    if (open) input.focus();
+  };
+  launcher.addEventListener('click', () => setOpen(panel.hidden));
+  close.addEventListener('click', () => setOpen(false));
+  const addMessage = (text, type) => {
+    const node = document.createElement('div');
+    node.className = 'orbita-message orbita-message-' + type;
+    node.textContent = text;
+    messages.appendChild(node);
+    messages.scrollTop = messages.scrollHeight;
+    return node;
+  };
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const message = input.value.trim();
+    if (!message) return;
+    addMessage(message, 'user');
+    input.value = '';
+    const status = document.createElement('div');
+    status.className = 'orbita-message-status';
+    status.textContent = 'ORBITA is thinking…';
+    messages.appendChild(status);
+    messages.scrollTop = messages.scrollHeight;
+    try {
+      const response = await fetch('/api/chat', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({message})
+      });
+      if (!response.ok) throw new Error('AI service is not connected yet.');
+      const data = await response.json();
+      status.remove();
+      addMessage(data.reply || 'I could not generate a response. Please try again.', 'ai');
+    } catch (error) {
+      status.remove();
+      addMessage('The chat interface is ready, but the live AI service is not connected yet. A secure server-side AI API needs to be configured before I can reply.', 'ai');
+    }
+  });
+})();
