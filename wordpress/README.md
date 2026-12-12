@@ -18,4 +18,4 @@ The standalone responsive preview is available at `../innovation.html` when host
 
 ## Before publishing
 
-Replace the example ORBITA brand, contact email (`hello@hello.orbita.example`), sample metrics and illustrative images with the real organisation's details. The figures are design placeholders, not verified impact claims.
+Replace the example ORBITA brand, contact email (`hello@orbita.example`), sample metrics and illustrative images with the real organisation's details. The figures are design placeholders, not verified impact claims.
