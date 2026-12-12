@@ -1,4 +1,4 @@
-/* NOVA Gutenberg pattern styles. Add to your theme stylesheet or enqueue this file. */
+/* ORBITA Gutenberg pattern styles. Add to your theme stylesheet or enqueue this file. */
 .nova-page{--nova-ink:#10152d;--nova-paper:#f5f5f0;--nova-violet:#8874ff;--nova-lime:#d8ff67;color:var(--nova-ink);font-family:"DM Sans",sans-serif}
 .nova-page .nova-announcement{background:var(--nova-lime);padding:8px 18px;font-size:10px;font-weight:800;letter-spacing:.12em}
 .nova-page .nova-nav{padding-top:22px;padding-bottom:22px}
